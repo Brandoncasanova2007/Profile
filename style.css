@@ -1,0 +1,39 @@
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+
+.perfil img {
+  width: 200px;      /* tamaño base */
+  max-width: 100%;   /* nunca será más grande que su contenedor */
+  height: auto;      /* mantiene la proporción */
+  border-radius: 50%; /* forma circular/ovalada */
+}
+.info h2 {
+  margin: 0;
+}
+.info p {
+  margin: 5px 0 10px;
+}
+
+@media (max-width: 576px) {
+  .perfil {
+    flex-direction: column; 
+    text-align: center;
+  }
+  .perfil img {
+    width: 120px; 
+  }
+}
+@media (min-width: 577px) and (max-width: 768px) {
+  .perfil img {
+    width: 160px;
+  }
+}
